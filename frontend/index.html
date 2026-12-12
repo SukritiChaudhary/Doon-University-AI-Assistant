@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Doon University AI Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+         MAIN CHATBOT
+    =========================================== -->
+
+    <div class="chatbot-container">
+
+
+        <!-- ======================================
+             HEADER
+        ======================================= -->
+
+        <header class="chat-header">
+
+
+            <div class="header-left">
+
+
+                <!-- UNIVERSITY ICON -->
+
+                <div class="university-icon">
+                    🏫
+                </div>
+
+
+                <!-- UNIVERSITY INFORMATION -->
+
+                <div class="header-info">
+
+                    <h1>
+                        Doon University
+                    </h1>
+
+                    <p>
+                        AI Information Assistant
+                    </p>
+
+
+                    <!-- ONLINE STATUS -->
+
+                    <div class="online-status">
+
+                        <span class="status-dot"></span>
+
+                        <span>
+                            Online
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLEAR CHAT -->
+
+            <button
+                id="clearChatBtn"
+                class="clear-btn"
+                title="Clear chat"
+                aria-label="Clear chat"
+            >
+                🗑️
+            </button>
+
+        </header>
+
+
+
+        <!-- ======================================
+             CHAT AREA
+        ======================================= -->
+
+        <main
+            id="chatBox"
+            class="chat-box"
+        >
+
+
+            <!-- ==================================
+                 WELCOME MESSAGE
+            =================================== -->
+
+            <div class="message bot-message welcome-message">
+
+
+                <!-- BOT AVATAR -->
+
+                <div class="avatar bot-avatar">
+                    🤖
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="message-content">
+
+                    <h3>
+                        Hello! 👋
+                    </h3>
+
+                    <p>
+                        I'm the Doon University AI Assistant.
+                    </p>
+
+                    <p>
+                        I can help you find information about
+                        programmes, schools, departments,
+                        admissions and university facilities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 QUICK QUESTIONS
+            =================================== -->
+
+            <div class="quick-section">
+
+
+                <p class="quick-title">
+                    How can I help you today?
+                </p>
+
+
+                <div class="quick-buttons">
+
+
+                    <!-- PROGRAMMES -->
+
+                    <button
+                        class="quick-btn"
+                        data-question="How many UG programmes are there?"
+                    >
+
+                        <span class="quick-icon">
+                            🎓
+                        </span>
+
+                        <span class="quick-text">
+
+                            <strong>
+                                Programmes
+                            </strong>
+
+                            <small>
+                                Explore UG programmes
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- SCHOOLS -->
+
+                    <button
+                        class="quick-btn"
+                        data-question="How many schools are there?"
+                    >
+
+                        <span class="quick-icon">
+                            🏫
+                        </span>
+
+                        <span class="quick-text">
+
+                            <strong>
+                                Schools
+                            </strong>
+
+                            <small>
+                                View university schools
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- DEPARTMENTS -->
+
+                    <button
+                        class="quick-btn"
+                        data-question="How many departments are there?"
+                    >
+
+                        <span class="quick-icon">
+                            📚
+                        </span>
+
+                        <span class="quick-text">
+
+                            <strong>
+                                Departments
+                            </strong>
+
+                            <small>
+                                Explore departments
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- NOTICES -->
+
+                    <button
+                        class="quick-btn"
+                        data-question="Show me the latest notices"
+                    >
+
+                        <span class="quick-icon">
+                            📢
+                        </span>
+
+                        <span class="quick-text">
+
+                            <strong>
+                                Latest Notices
+                            </strong>
+
+                            <small>
+                                View recent notices
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+
+        </main>
+
+
+
+        <!-- ======================================
+             TYPING INDICATOR
+        ======================================= -->
+
+        <div
+            id="typingIndicator"
+            class="typing-indicator hidden"
+        >
+
+            <div class="typing-avatar">
+                🤖
+            </div>
+
+            <span>
+                Assistant is typing
+            </span>
+
+            <div class="typing-dots">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ======================================
+             INPUT AREA
+        ======================================= -->
+
+        <footer class="input-area">
+
+
+            <!-- INPUT -->
+
+            <div class="input-wrapper">
+
+                <span class="input-icon">
+                    💬
+                </span>
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask something about Doon University..."
+                    autocomplete="off"
+                    aria-label="Ask something about Doon University"
+                >
+
+            </div>
+
+
+            <!-- SEND BUTTON -->
+
+            <button
+                id="sendBtn"
+                aria-label="Send message"
+            >
+
+                <span>
+                    Send
+                </span>
+
+                <span class="send-icon">
+                    ➤
+                </span>
+
+            </button>
+
+
+        </footer>
+
+
+    </div>
+
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

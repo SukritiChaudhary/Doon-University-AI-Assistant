@@ -1,0 +1,118 @@
+{
+    "university": {
+        "name": "Doon University",
+        "location": "Dehradun, Uttarakhand, India",
+        "type": "State Government University",
+        "website": "https://www.doonuniversity.ac.in/"
+    },
+
+    "academics": {
+    "courses": {
+        "bsc_physics": {
+    "name": "B.Sc. Physics (Hons./Hons. with Research)",
+    "duration": "4 Years [8 Semesters]",
+    "seats": 40,
+    "admission_mode": "Entrance Test",
+    "eligibility": "10+2 with Physics, Chemistry and Mathematics or Biology"
+},
+
+"bsc_chemistry": {
+    "name": "B.Sc. Chemistry (Hons./Hons. with Research)",
+    "duration": "4 Years [8 Semesters]",
+    "seats": 40,
+    "admission_mode": "Entrance Test",
+    "eligibility": "10+2 with Physics, Chemistry and Mathematics or Biology"
+},
+
+"bsc_mathematics": {
+    "name": "B.Sc. Mathematics (Hons./Hons. with Research)",
+    "duration": "4 Years [8 Semesters]",
+    "seats": 40,
+    "admission_mode": "Entrance Test",
+    "eligibility": "10+2 with Physics, Chemistry and Mathematics"
+},
+
+"bdes": {
+    "name": "B.Des. (Bachelor of Design) (Hons./Hons. with Research)",
+    "duration": "4 Years [8 Semesters]",
+    "seats": 35,
+    "admission_mode": "Entrance Test",
+    "eligibility": "10+2 in any subject"
+},
+        "bsc_computer_science": {
+            "name": "B.Sc. (Hons./Hons. with Research) Computer Science",
+            "duration": "4 Years",
+            "seats": 40,
+            "eligibility": "10+2 with Physics and Mathematics",
+            "admission_mode": "JEE Main Score"
+        },
+
+        "btech_computer_science": {
+            "name": "B.Tech. Computer Science and Engineering",
+            "duration": "4 Years",
+            "seats": 80,
+            "eligibility": "10+2 with Physics and Mathematics",
+            "admission_mode": "JEE Main Score"
+        }
+    },
+
+    "departments": {},
+    "faculty": {},
+    "syllabus": {}
+},
+
+    "admissions": {
+    "process": {
+        "information": "Doon University conducts admissions for various undergraduate and postgraduate programmes according to the admission notification, eligibility criteria, admission rules and prospectus for the relevant academic session."
+    },
+
+    "eligibility": {
+        "undergraduate": "For the 2026-27 UG programmes, applicants generally need to have passed 10+2 from a recognized board. The exact subjects and minimum marks depend on the programme.",
+        "postgraduate": "For the 2026-27 PG programmes, applicants generally need a relevant graduation degree from a recognized university. The exact eligibility depends on the programme."
+    },
+
+    "fees": {
+        "information": "Programme-wise fees vary. The official 2026-27 admission information provides the semester fee for each programme."
+    },
+
+    "important_dates": {
+        "academic_session": "2026-27",
+        "notification": "15 April 2026",
+        "online_application_start": "27 April 2026",
+        "online_application_last_date": "31 May 2026"
+    },
+
+    "sources": {
+        "official_website": "https://www.doonuniversity.ac.in/",
+        "prospectus": "https://www.doonuniversity.ac.in/index.php/admissions/download_prospectus"
+    },
+
+    "student_facilities": {
+        "hostel": {},
+        "library": {},
+        "laboratories": {},
+        "sports": {},
+        "clubs": {}
+    },
+
+    "examinations": {
+        "results": {},
+        "timetable": {},
+        "rules": {}
+    },
+
+    "scholarships": {},
+
+    "research": {},
+
+    "placements": {},
+
+    "notices": {},
+
+    "events": {},
+
+    "contact": {},
+
+    "faq": {}
+}
+}
