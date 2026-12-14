@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sum-counts-official",
+    "title": "How many programmes, schools and departments (official counts)",
+    "content": "According to the Doon University Prospectus 2026-27, the university has 9 schools on campus offering 20 undergraduate (UG) and 56 postgraduate (PG) programmes. It offers Ph.D. programmes in 17 courses and certificate programmes in various fields. 1-year Master's programmes are offered in 29 disciplines under NEP-2020, and a PG Diploma in GIS and a Diploma in Theatre Arts are also offered. Besides the 9 schools, the university has centres such as the Dr. Nitya Nand Himalayan Research and Study Centre, the Global South Centre for Urban Studies, the Centre for Hindu Studies, the Centre for Public Policy and the Dr. Ambedkar Chair.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "counts",
+    "schools": 9,
+    "ug": 20,
+    "pg": 56,
+    "phd": 17
+  },
+  {
+    "id": "sum-ug-list",
+    "title": "List of all UG programmes (20) with school",
+    "content": "Doon University offers 20 undergraduate programmes (4-year, NEP-2020; the prospectus counts B.Com. once although it runs in two batches). They are: 1. B.A. Chinese (Hons/Hons with Research) [School of Languages]; 2. B.A. English (Hons/Hons with Research) [School of Languages]; 3. B.A. French (Hons/Hons with Research) [School of Languages]; 4. B.A. German (Hons/Hons with Research) [School of Languages]; 5. B.A. Japanese (Hons/Hons with Research) [School of Languages]; 6. B.A. Media & Communication Studies (Hons/Hons with Research) [School of Media & Communication Studies]; 7. B.A. Spanish (Hons/Hons with Research) [School of Languages]; 8. B.Com. (Hons/Hons with Research) [School of Management]; 9. B.Des. (Bachelor of Design) (Hons/Hons with Research) [School of Design]; 10. B.Sc. Biological Sciences (Hons/Hons with Research) [School of Biological Sciences]; 11. B.Sc. Chemistry (Hons/Hons with Research) [School of Physical Sciences]; 12. B.Sc. Computer Science (Hons/Hons with Research) [School of Technology]; 13. B.Sc. Economics (Hons/Hons with Research) [School of Social Sciences]; 14. B.Sc. Geography (Hons/Hons with Research) [Dr. Nitya Nand Himalayan Research and Study Centre]; 15. B.Sc. Geology (Hons/Hons with Research) [Dr. Nitya Nand Himalayan Research and Study Centre]; 16. B.Sc. Mathematics (Hons/Hons with Research) [School of Physical Sciences]; 17. B.Sc. Physics (Hons/Hons with Research) [School of Physical Sciences]; 18. B.Sc. in Applied Psychology (Hons/Hons with Research) [School of Social Sciences]; 19. B.Tech. Computer Science & Engineering (Hons/Hons with Research) [School of Technology]; 20. BBA (Hons/Hons with Research) [School of Management].",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "ug_list"
+  },
+  {
+    "id": "sum-pg-list",
+    "title": "List of all PG programmes",
+    "content": "Doon University offers 56 postgraduate programmes (prospectus figure), many available as both a 2-year and a 1-year version. The distinct PG programmes by school are: School of Physical Sciences: M.Sc. Chemistry, M.Sc. Material Science, M.Sc. Mathematics, M.Sc. Physics | School of Design: M.Des. (Master of Design) | School of Technology: M.Sc. Computer Science, M.Tech. (Computer Science and Engineering) | School of Environment and Natural Resources: M.Sc. Environmental Science, M.Sc. Environmental Science (Specialisation in NRM), M.Tech. Environmental Technology | School of Media & Communication Studies: M.A. Media & Communication Studies | School of Management: Executive MBA (Weekend Programme), Master of Business Administration (MBA) | School of Languages: M.A. Chinese, M.A. English, M.A. French, M.A. German, M.A. Japanese, M.A. Spanish | School of Social Sciences: M.A. Economics, M.A. Hindu Studies, M.A. Social Work, M.A./M.Sc. Anthropology, M.Sc. Economics, M.Sc. in Applied Psychology, Master of Library and Information Science (MLISc), Master of Library and Information Science (MLISc) after BLib.Sc/BLISc | Dr. Nitya Nand Himalayan Research and Study Centre: M.A. Theatre, M.Sc. Geography, M.Sc. Geology | Dr. Nitya Nand Himalayan Research and Study Centre (Global South Centre for Urban Studies): M.Sc. Urban Development Management | School of Biological Sciences: M.Sc. Biological Sciences. The PG Diploma in GIS is offered separately.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "pg_list"
+  },
+  {
+    "id": "sum-phd-list",
+    "title": "List of all Ph.D. programmes",
+    "content": "Ph.D. programmes listed in the prospectus 2026-27 by school: School of Physical Sciences: Chemistry, Physics, Mathematics | School of Technology: Computer Science | School of Environment and Natural Resources: Environmental Science | School of Media & Communication Studies: Media & Communication Studies | School of Management: Management | School of Languages: English, French, Spanish, German, Japanese | School of Social Sciences: Economics, Psychology, Dr. Ambedkar Chair | Dr. Nitya Nand Himalayan Research and Study Centre: Geology, Geography | School of Design: Design. The prospectus says Ph.D. is offered in 17 courses (the Dr. Ambedkar Chair Ph.D. runs as a mandate of the Chair). Ph.D. admission is notified separately.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "phd_list"
+  },
+  {
+    "id": "sum-cert-list",
+    "title": "List of certificate and diploma programmes",
+    "content": "Certificate programmes: School of Languages offers one-year evening certificate programmes in Spanish, German, Chinese, Japanese and French (100 seats each) and Sanskrit (30 seats). The Dr. Nitya Nand Himalayan Research and Study Centre offers a Diploma in Theatre Arts and one-year certificate courses in Garhwali, Kumauni and Jaunsari languages (20 seats each). A PG Diploma in GIS (25 seats) is also offered.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "cert_list"
+  },
+  {
+    "id": "sum-schools-list",
+    "title": "List of all schools (9) and centres",
+    "content": "Doon University has 9 schools: 1. School of Environment and Natural Resources; 2. School of Media & Communication Studies; 3. School of Languages; 4. School of Social Sciences; 5. School of Management; 6. School of Technology; 7. School of Physical Sciences; 8. School of Design; 9. School of Biological Sciences. Centres: Dr. Nitya Nand Himalayan Research and Study Centre (includes the Global South Centre for Urban Studies), Centre for Hindu Studies, Centre for Public Policy (CPP), Centre of Innovation, Incubation Entrepreneurship and Industrial Relationship (CIIEIR) and the Dr. Ambedkar Chair.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "summary",
+    "kind": "schools_list"
+  },
+  {
+    "id": "sum-departments-list",
+    "title": "List of departments (18) as listed on the university website",
+    "content": "The university website's Schools and Departments menu lists 18 departments: 1. Department of Chinese Studies (School of Languages); 2. Department of English (School of Languages); 3. Department of French and Francophone Studies (School of Languages); 4. Department of German Studies (School of Languages); 5. Department of Japanese Studies (School of Languages); 6. Department of Spanish Studies (School of Languages); 7. Department of Economics (School of Social Sciences); 8. Department of Psychology (School of Social Sciences); 9. Department of Social Work (School of Social Sciences); 10. Department of Social Anthropology (School of Social Sciences); 11. Department of Library and Information Sciences (School of Social Sciences); 12. Department of Computer Science (School of Technology); 13. Department of Chemistry (School of Physical Sciences); 14. Department of Physics (School of Physical Sciences); 15. Department of Mathematics (School of Physical Sciences); 16. Department of Geography (Dr. Nitya Nand Himalayan Research and Study Centre); 17. Department of Geology (Dr. Nitya Nand Himalayan Research and Study Centre); 18. Department of Theatre Studies (Dr. Nitya Nand Himalayan Research and Study Centre). Note: the prospectus does not state an official total number of departments; this count is taken from the website menu.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "summary",
+    "kind": "departments_list",
+    "departments": 18
+  }
+]

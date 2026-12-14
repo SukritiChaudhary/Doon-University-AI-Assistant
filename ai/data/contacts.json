@@ -1,0 +1,225 @@
+[
+  {
+    "id": "con-off-01",
+    "title": "Contact: Vice Chancellor",
+    "content": "Vice Chancellor, Doon University. Phone: 0135-2533102. Email: vcoffice@doonuniversity.ac.in. Name: Prof. Surekha Dangwal.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-02",
+    "title": "Contact: Registrar",
+    "content": "Registrar, Doon University. Phone: 0135-2533136 / 0135-2533137. Email: regoffice@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-03",
+    "title": "Contact: Finance Controller",
+    "content": "Finance Controller, Doon University. Phone: 0135-2533121. Email: fc@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-04",
+    "title": "Contact: Ombudsperson",
+    "content": "Ombudsperson, Doon University. Phone: 0135-2533136. Email: regoffice@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-05",
+    "title": "Contact: University Librarian",
+    "content": "University Librarian, Doon University. Phone: 0135-2533126. Email: hod.library@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-06",
+    "title": "Contact: Deputy Registrar",
+    "content": "Deputy Registrar, Doon University. Phone: 0135-2533105. Email: dr@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-07",
+    "title": "Contact: Assistant Engineer",
+    "content": "Assistant Engineer, Doon University. Phone: 0135-2533105. Email: ae@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-08",
+    "title": "Contact: Assistant Registrar (Account)",
+    "content": "Assistant Registrar (Account), Doon University. Phone: 0135-2533135.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-off-09",
+    "title": "Contact: Assistant Registrar (Project)",
+    "content": "Assistant Registrar (Project), Doon University. Phone: 0135-2533116. Email: aradmin@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-01",
+    "title": "Contact: Dean Student Welfare",
+    "content": "Dean Student Welfare: Prof. H. C. Purohit. Phone: 9415207263. Email: dsw@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-02",
+    "title": "Contact: Chief Proctor",
+    "content": "Chief Proctor: Prof. S. S. Suthar. Phone: 8954544454.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-03",
+    "title": "Contact: Chief Warden",
+    "content": "Chief Warden: Prof. Suneet Naithani. Phone: 9456547707. Email: cw@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-04",
+    "title": "Contact: IQAC",
+    "content": "IQAC: Prof. H. C. Purohit. Phone: 9415207263. Email: iqac@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-05",
+    "title": "Contact: Dean International Affairs",
+    "content": "Dean International Affairs: Dr. Achlesh Daverey. Phone: 8006453578. Email: office.ia@doonuniversity.ac.in. (The prospectus prints this address as '@doonuniveristy.ac.in', which looks like a typo; verify before relying on it.)",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-06",
+    "title": "Contact: Store and Purchase Officer",
+    "content": "Store and Purchase Officer: Dr. Rajeev Saran Ahluwalia. Email: spo@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-07",
+    "title": "Contact: Career Counselling and Placement Cell",
+    "content": "Career Counselling and Placement Cell: Dr. Swati Bisht. Phone: 9897226691. Email: placementcell@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-08",
+    "title": "Contact: NCC",
+    "content": "NCC: Lt. Dr. Smita Tripathi. Phone: 9027491942.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-09",
+    "title": "Contact: NSS",
+    "content": "NSS: Dr. Vaishali. Phone: 9760206658.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-10",
+    "title": "Contact: Anti-Ragging Committee",
+    "content": "Anti-Ragging Committee: Vice Chancellor (Chairperson). Phone: 0135-2533102. Email: vcdoon@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-11",
+    "title": "Contact: Anti-Drug Committee",
+    "content": "Anti-Drug Committee: Prof. Reena Singh. Phone: 9871208405. Email: reenasinghsom@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-12",
+    "title": "Contact: SC/ST Cell",
+    "content": "SC/ST Cell: Dr. Achlesh Daverey. Phone: 8006453578. Email: achlesh.senr@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-13",
+    "title": "Contact: Examination Cell, NEP Coordinator, ICT Cell, Earn while you Learn",
+    "content": "Examination Cell, NEP Coordinator, ICT Cell, Earn while you Learn: Prof. Narender Kumar Rawal. Phone: 9411775966.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-14",
+    "title": "Contact: Sports Committee",
+    "content": "Sports Committee: Prof. Suneet Naithani. Phone: 9456547707.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-15",
+    "title": "Contact: Cultural Committee",
+    "content": "Cultural Committee: Prof. Chetana Pokhriyal. Phone: 9412900913.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-16",
+    "title": "Contact: Student Grievance Redressal Committee",
+    "content": "Student Grievance Redressal Committee: Prof. Rajesh Kumar. Phone: 8126301529.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-17",
+    "title": "Contact: Committee of Redressal of Gender Issues (ICC)",
+    "content": "Committee of Redressal of Gender Issues (ICC): Prof. Reena Singh. Phone: 8077859688.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-cell-18",
+    "title": "Contact: Research & Development Cell",
+    "content": "Research & Development Cell: Dr. Arun Kumar. Phone: 9911002339. Email: akumar.ch@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "contact"
+  },
+  {
+    "id": "con-admission",
+    "title": "Admission helpline",
+    "content": "For admission help: phone 0135-2533136 or 0135-2533137; email admission@doonuniversity.ac.in. Registrar office: regoffice@doonuniversity.ac.in.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  }
+]

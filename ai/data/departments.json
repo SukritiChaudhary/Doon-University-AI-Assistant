@@ -1,0 +1,164 @@
+[
+  {
+    "id": "dept-01",
+    "title": "Department of Chinese Studies",
+    "content": "Department of Chinese Studies is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-02",
+    "title": "Department of English",
+    "content": "Department of English is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-03",
+    "title": "Department of French and Francophone Studies",
+    "content": "Department of French and Francophone Studies is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-04",
+    "title": "Department of German Studies",
+    "content": "Department of German Studies is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-05",
+    "title": "Department of Japanese Studies",
+    "content": "Department of Japanese Studies is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-06",
+    "title": "Department of Spanish Studies",
+    "content": "Department of Spanish Studies is a department of the School of Languages at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Languages"
+  },
+  {
+    "id": "dept-07",
+    "title": "Department of Economics",
+    "content": "Department of Economics is a department of the School of Social Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Social Sciences"
+  },
+  {
+    "id": "dept-08",
+    "title": "Department of Psychology",
+    "content": "Department of Psychology is a department of the School of Social Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Social Sciences"
+  },
+  {
+    "id": "dept-09",
+    "title": "Department of Social Work",
+    "content": "Department of Social Work is a department of the School of Social Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Social Sciences"
+  },
+  {
+    "id": "dept-10",
+    "title": "Department of Social Anthropology",
+    "content": "Department of Social Anthropology is a department of the School of Social Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Social Sciences"
+  },
+  {
+    "id": "dept-11",
+    "title": "Department of Library and Information Sciences",
+    "content": "Department of Library and Information Sciences is a department of the School of Social Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Social Sciences"
+  },
+  {
+    "id": "dept-12",
+    "title": "Department of Computer Science",
+    "content": "Department of Computer Science is a department of the School of Technology at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Technology"
+  },
+  {
+    "id": "dept-13",
+    "title": "Department of Chemistry",
+    "content": "Department of Chemistry is a department of the School of Physical Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Physical Sciences"
+  },
+  {
+    "id": "dept-14",
+    "title": "Department of Physics",
+    "content": "Department of Physics is a department of the School of Physical Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Physical Sciences"
+  },
+  {
+    "id": "dept-15",
+    "title": "Department of Mathematics",
+    "content": "Department of Mathematics is a department of the School of Physical Sciences at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "School of Physical Sciences"
+  },
+  {
+    "id": "dept-16",
+    "title": "Department of Geography",
+    "content": "Department of Geography is a department of the Dr. Nitya Nand Himalayan Research and Study Centre at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "Dr. Nitya Nand Himalayan Research and Study Centre"
+  },
+  {
+    "id": "dept-17",
+    "title": "Department of Geology",
+    "content": "Department of Geology is a department of the Dr. Nitya Nand Himalayan Research and Study Centre at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "Dr. Nitya Nand Himalayan Research and Study Centre"
+  },
+  {
+    "id": "dept-18",
+    "title": "Department of Theatre Studies",
+    "content": "Department of Theatre Studies is a department of the Dr. Nitya Nand Himalayan Research and Study Centre at Doon University.",
+    "source_url": "https://doonuniversity.ac.in/home",
+    "last_updated": "2026-12-12",
+    "type": "department",
+    "school": "Dr. Nitya Nand Himalayan Research and Study Centre"
+  }
+]

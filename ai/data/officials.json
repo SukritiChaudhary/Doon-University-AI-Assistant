@@ -1,0 +1,524 @@
+[
+  {
+    "id": "off-01",
+    "title": "Vice Chancellor",
+    "content": "The Vice Chancellor of Doon University is Prof. Surekha Dangwal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Vice Chancellor",
+    "person": "Prof. Surekha Dangwal"
+  },
+  {
+    "id": "off-02",
+    "title": "Hon'ble Governor & Chancellor",
+    "content": "The Hon'ble Governor & Chancellor of Doon University is Dr. Dhal Singh Bisen.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Hon'ble Governor & Chancellor",
+    "person": "Dr. Dhal Singh Bisen"
+  },
+  {
+    "id": "off-03",
+    "title": "Registrar",
+    "content": "The Registrar of Doon University is Mr. Durgesh Dimri (Incharge).",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Registrar",
+    "person": "Mr. Durgesh Dimri (Incharge)"
+  },
+  {
+    "id": "off-04",
+    "title": "Finance Controller",
+    "content": "The Finance Controller of Doon University is Smt. Smriti Khanduri.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Finance Controller",
+    "person": "Smt. Smriti Khanduri"
+  },
+  {
+    "id": "off-05",
+    "title": "Ombudsperson",
+    "content": "The Ombudsperson of Doon University is Prof. O.P.S. Negi.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Ombudsperson",
+    "person": "Prof. O.P.S. Negi"
+  },
+  {
+    "id": "off-06",
+    "title": "Coordinator IQAC",
+    "content": "The Coordinator IQAC of Doon University is Prof. H.C. Purohit.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Coordinator IQAC",
+    "person": "Prof. H.C. Purohit"
+  },
+  {
+    "id": "off-07",
+    "title": "Dean Student Welfare",
+    "content": "The Dean Student Welfare of Doon University is Prof. H.C. Purohit.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean Student Welfare",
+    "person": "Prof. H.C. Purohit"
+  },
+  {
+    "id": "off-08",
+    "title": "Dean School of Environment & Natural Resources",
+    "content": "The Dean School of Environment & Natural Resources of Doon University is Prof. Suneet Naithani.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Environment & Natural Resources",
+    "person": "Prof. Suneet Naithani"
+  },
+  {
+    "id": "off-09",
+    "title": "Dean School of Management",
+    "content": "The Dean School of Management of Doon University is Prof. Gajender Singh.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Management",
+    "person": "Prof. Gajender Singh"
+  },
+  {
+    "id": "off-10",
+    "title": "Dean School of Media & Communication Studies",
+    "content": "The Dean School of Media & Communication Studies of Doon University is Prof. Rajesh Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Media & Communication Studies",
+    "person": "Prof. Rajesh Kumar"
+  },
+  {
+    "id": "off-11",
+    "title": "Dean School of Social Sciences",
+    "content": "The Dean School of Social Sciences of Doon University is Prof. Rajendra P. Mamgain.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Social Sciences",
+    "person": "Prof. Rajendra P. Mamgain"
+  },
+  {
+    "id": "off-12",
+    "title": "Dean School of Languages",
+    "content": "The Dean School of Languages of Doon University is Prof. Chetana Pokhriyal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Languages",
+    "person": "Prof. Chetana Pokhriyal"
+  },
+  {
+    "id": "off-13",
+    "title": "Dean School of Technology",
+    "content": "The Dean School of Technology of Doon University is Prof. Narender Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean School of Technology",
+    "person": "Prof. Narender Kumar"
+  },
+  {
+    "id": "off-14",
+    "title": "Dean (In charge) School of Physical Sciences",
+    "content": "The Dean (In charge) School of Physical Sciences of Doon University is Prof. Arun Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean (In charge) School of Physical Sciences",
+    "person": "Prof. Arun Kumar"
+  },
+  {
+    "id": "off-15",
+    "title": "Dean (In charge) School of Design",
+    "content": "The Dean (In charge) School of Design of Doon University is Prof. Rajendra P. Mamgain.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean (In charge) School of Design",
+    "person": "Prof. Rajendra P. Mamgain"
+  },
+  {
+    "id": "off-16",
+    "title": "Dean (In charge) School of Biological Sciences",
+    "content": "The Dean (In charge) School of Biological Sciences of Doon University is Prof. Surendra Singh Suthar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Dean (In charge) School of Biological Sciences",
+    "person": "Prof. Surendra Singh Suthar"
+  },
+  {
+    "id": "off-17",
+    "title": "HOD School of Environment and Natural Resources",
+    "content": "The HOD School of Environment and Natural Resources of Doon University is Prof. Suneet Naithani.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD School of Environment and Natural Resources",
+    "person": "Prof. Suneet Naithani"
+  },
+  {
+    "id": "off-18",
+    "title": "HOD School of Management",
+    "content": "The HOD School of Management of Doon University is Prof. Reena Singh.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD School of Management",
+    "person": "Prof. Reena Singh"
+  },
+  {
+    "id": "off-19",
+    "title": "HOD School of Media & Communication Studies",
+    "content": "The HOD School of Media & Communication Studies of Doon University is Prof. Rajesh Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD School of Media & Communication Studies",
+    "person": "Prof. Rajesh Kumar"
+  },
+  {
+    "id": "off-20",
+    "title": "HOD Department of Economics",
+    "content": "The HOD Department of Economics of Doon University is Prof. Rajender Prasad Mamgain.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Economics",
+    "person": "Prof. Rajender Prasad Mamgain"
+  },
+  {
+    "id": "off-21",
+    "title": "HOD Department of Physics",
+    "content": "The HOD Department of Physics of Doon University is Dr. Himani Sharma.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Physics",
+    "person": "Dr. Himani Sharma"
+  },
+  {
+    "id": "off-22",
+    "title": "HOD Department of Chemistry",
+    "content": "The HOD Department of Chemistry of Doon University is Prof. Arun Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Chemistry",
+    "person": "Prof. Arun Kumar"
+  },
+  {
+    "id": "off-23",
+    "title": "HOD Department of Mathematics",
+    "content": "The HOD Department of Mathematics of Doon University is Dr. Asha Ram Gairola.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Mathematics",
+    "person": "Dr. Asha Ram Gairola"
+  },
+  {
+    "id": "off-24",
+    "title": "HOD Department of Computer Science",
+    "content": "The HOD Department of Computer Science of Doon University is Prof. Narender Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Computer Science",
+    "person": "Prof. Narender Kumar"
+  },
+  {
+    "id": "off-25",
+    "title": "HOD Department of English",
+    "content": "The HOD Department of English of Doon University is Prof. Chetana Pokhriyal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of English",
+    "person": "Prof. Chetana Pokhriyal"
+  },
+  {
+    "id": "off-26",
+    "title": "HOD Department of Spanish Studies",
+    "content": "The HOD Department of Spanish Studies of Doon University is Dr. Mala Shikha.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Spanish Studies",
+    "person": "Dr. Mala Shikha"
+  },
+  {
+    "id": "off-27",
+    "title": "HOD Department of Chinese Studies",
+    "content": "The HOD Department of Chinese Studies of Doon University is Ms. Tanvi Negi.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Chinese Studies",
+    "person": "Ms. Tanvi Negi"
+  },
+  {
+    "id": "off-28",
+    "title": "HOD Department of German Studies",
+    "content": "The HOD Department of German Studies of Doon University is Dr. Vipul Goswami.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of German Studies",
+    "person": "Dr. Vipul Goswami"
+  },
+  {
+    "id": "off-29",
+    "title": "HOD Department of Japanese Studies",
+    "content": "The HOD Department of Japanese Studies of Doon University is Ms. Deepika Bhatia.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Japanese Studies",
+    "person": "Ms. Deepika Bhatia"
+  },
+  {
+    "id": "off-30",
+    "title": "HOD Department of French Studies",
+    "content": "The HOD Department of French Studies of Doon University is Ms. Shubhra Kukreti.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of French Studies",
+    "person": "Ms. Shubhra Kukreti"
+  },
+  {
+    "id": "off-31",
+    "title": "HOD School of Design",
+    "content": "The HOD School of Design of Doon University is Ms. Dhriti Dhaundiyal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD School of Design",
+    "person": "Ms. Dhriti Dhaundiyal"
+  },
+  {
+    "id": "off-32",
+    "title": "HOD Department of Geology",
+    "content": "The HOD Department of Geology of Doon University is Dr. Vipin Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Geology",
+    "person": "Dr. Vipin Kumar"
+  },
+  {
+    "id": "off-33",
+    "title": "HOD Department of Geography",
+    "content": "The HOD Department of Geography of Doon University is Prof. B.S. Bisht.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "HOD Department of Geography",
+    "person": "Prof. B.S. Bisht"
+  },
+  {
+    "id": "off-34",
+    "title": "I/c HOD Department of Psychology",
+    "content": "The I/c HOD Department of Psychology of Doon University is Dr. Rajesh Bhatt.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "I/c HOD Department of Psychology",
+    "person": "Dr. Rajesh Bhatt"
+  },
+  {
+    "id": "off-35",
+    "title": "Controller of Examination (In charge)",
+    "content": "The Controller of Examination (In charge) of Doon University is Prof. Narendra Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Controller of Examination (In charge)",
+    "person": "Prof. Narendra Kumar"
+  },
+  {
+    "id": "off-36",
+    "title": "Assistant Co-ordinator Examination",
+    "content": "The Assistant Co-ordinator Examination of Doon University is Dr. Anuj Kumar & Dr. Smita Tripathi.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Assistant Co-ordinator Examination",
+    "person": "Dr. Anuj Kumar & Dr. Smita Tripathi"
+  },
+  {
+    "id": "off-37",
+    "title": "Librarian, Central Library",
+    "content": "The Librarian, Central Library of Doon University is Dr. Ashish Kumar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Librarian, Central Library",
+    "person": "Dr. Ashish Kumar"
+  },
+  {
+    "id": "off-38",
+    "title": "Deputy Librarian",
+    "content": "The Deputy Librarian of Doon University is Dr. Udita Negi.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Deputy Librarian",
+    "person": "Dr. Udita Negi"
+  },
+  {
+    "id": "off-39",
+    "title": "Chief Proctor",
+    "content": "The Chief Proctor of Doon University is Prof. Surendra Singh Suthar.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Chief Proctor",
+    "person": "Prof. Surendra Singh Suthar"
+  },
+  {
+    "id": "off-40",
+    "title": "Convener, Committee for Redressal of Gender Issues (CRGI)",
+    "content": "The Convener, Committee for Redressal of Gender Issues (CRGI) of Doon University is Prof. Reena Singh.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Convener, Committee for Redressal of Gender Issues (CRGI)",
+    "person": "Prof. Reena Singh"
+  },
+  {
+    "id": "off-41",
+    "title": "Director, Career Counselling Training & Placement Cell (CCTP)",
+    "content": "The Director, Career Counselling Training & Placement Cell (CCTP) of Doon University is Dr. Swati Bisht.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Director, Career Counselling Training & Placement Cell (CCTP)",
+    "person": "Dr. Swati Bisht"
+  },
+  {
+    "id": "off-42",
+    "title": "Chairman, Sports Committee",
+    "content": "The Chairman, Sports Committee of Doon University is Prof. Suneet Naithani.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Chairman, Sports Committee",
+    "person": "Prof. Suneet Naithani"
+  },
+  {
+    "id": "off-43",
+    "title": "Coordinator, Cultural Committee",
+    "content": "The Coordinator, Cultural Committee of Doon University is Prof. Chetana Pokhriyal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Coordinator, Cultural Committee",
+    "person": "Prof. Chetana Pokhriyal"
+  },
+  {
+    "id": "off-44",
+    "title": "Store and Purchase Officer",
+    "content": "The Store and Purchase Officer of Doon University is Dr. Rajeev Saran Ahluwalia.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Store and Purchase Officer",
+    "person": "Dr. Rajeev Saran Ahluwalia"
+  },
+  {
+    "id": "off-45",
+    "title": "Deputy Registrar",
+    "content": "The Deputy Registrar of Doon University is Mr. Durgesh Dimri.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Deputy Registrar",
+    "person": "Mr. Durgesh Dimri"
+  },
+  {
+    "id": "off-46",
+    "title": "Assistant Engineer",
+    "content": "The Assistant Engineer of Doon University is Mr. Shubham Nautiyal.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Assistant Engineer",
+    "person": "Mr. Shubham Nautiyal"
+  },
+  {
+    "id": "off-47",
+    "title": "Assistant Registrar (Admin)",
+    "content": "The Assistant Registrar (Admin) of Doon University is Mr. Divendu Rawat.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Assistant Registrar (Admin)",
+    "person": "Mr. Divendu Rawat"
+  },
+  {
+    "id": "off-48",
+    "title": "Assistant Registrar (Finance)",
+    "content": "The Assistant Registrar (Finance) of Doon University is Mr. Rohit Joshi.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Assistant Registrar (Finance)",
+    "person": "Mr. Rohit Joshi"
+  },
+  {
+    "id": "off-49",
+    "title": "Head Assistant",
+    "content": "The Head Assistant of Doon University is Mr. Prashant Mehta.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official",
+    "post": "Head Assistant",
+    "person": "Mr. Prashant Mehta"
+  },
+  {
+    "id": "off-sum-deans",
+    "title": "List of Deans of schools",
+    "content": "Deans (Who's Who): Dean School of Environment & Natural Resources: Prof. Suneet Naithani; Dean School of Management: Prof. Gajender Singh; Dean School of Media & Communication Studies: Prof. Rajesh Kumar; Dean School of Social Sciences: Prof. Rajendra P. Mamgain; Dean School of Languages: Prof. Chetana Pokhriyal; Dean School of Technology: Prof. Narender Kumar; Dean (In charge) School of Physical Sciences: Prof. Arun Kumar; Dean (In charge) School of Design: Prof. Rajendra P. Mamgain; Dean (In charge) School of Biological Sciences: Prof. Surendra Singh Suthar. The Dean Student Welfare is Prof. H.C. Purohit.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official_summary"
+  },
+  {
+    "id": "off-sum-hods",
+    "title": "List of Heads of Departments (HOD)",
+    "content": "Heads of departments/schools (Who's Who): HOD School of Environment and Natural Resources: Prof. Suneet Naithani; HOD School of Management: Prof. Reena Singh; HOD School of Media & Communication Studies: Prof. Rajesh Kumar; HOD Department of Economics: Prof. Rajender Prasad Mamgain; HOD Department of Physics: Dr. Himani Sharma; HOD Department of Chemistry: Prof. Arun Kumar; HOD Department of Mathematics: Dr. Asha Ram Gairola; HOD Department of Computer Science: Prof. Narender Kumar; HOD Department of English: Prof. Chetana Pokhriyal; HOD Department of Spanish Studies: Dr. Mala Shikha; HOD Department of Chinese Studies: Ms. Tanvi Negi; HOD Department of German Studies: Dr. Vipul Goswami; HOD Department of Japanese Studies: Ms. Deepika Bhatia; HOD Department of French Studies: Ms. Shubhra Kukreti; HOD School of Design: Ms. Dhriti Dhaundiyal; HOD Department of Geology: Dr. Vipin Kumar; HOD Department of Geography: Prof. B.S. Bisht; I/c HOD Department of Psychology: Dr. Rajesh Bhatt.",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official_summary"
+  },
+  {
+    "id": "off-sum-admin",
+    "title": "University administration: key officers",
+    "content": "Key officers (Who's Who): Vice Chancellor: Prof. Surekha Dangwal; Hon'ble Governor & Chancellor: Dr. Dhal Singh Bisen; Registrar: Mr. Durgesh Dimri (Incharge); Finance Controller: Smt. Smriti Khanduri; Ombudsperson: Prof. O.P.S. Negi; Coordinator IQAC: Prof. H.C. Purohit; Dean Student Welfare: Prof. H.C. Purohit; Store and Purchase Officer: Dr. Rajeev Saran Ahluwalia; Deputy Registrar: Mr. Durgesh Dimri; Assistant Engineer: Mr. Shubham Nautiyal; Assistant Registrar (Admin): Mr. Divendu Rawat; Assistant Registrar (Finance): Mr. Rohit Joshi; Head Assistant: Mr. Prashant Mehta. Registrar and Deputy Registrar are the same person, Mr. Durgesh Dimri (Registrar is in-charge).",
+    "source_url": "https://doonuniversity.ac.in/about_us/who_who",
+    "last_updated": "2026-12-12",
+    "type": "official_summary"
+  },
+  {
+    "id": "off-chancellor-verified",
+    "title": "Chancellor of Doon University",
+    "content": "The Governor of Uttarakhand is the ex-officio Chancellor of Doon University. Dr. Dhal Singh Bisen took oath as Governor of Uttarakhand on 19 October 2026 at Lok Bhavan, Dehradun, succeeding Lt. Gen. Gurmit Singh (Retd.).",
+    "source_url": "https://governoruk.gov.in/19-10-2026dr-dhal-singh-bisen-governor-designate-of-uttarakhand-took-oath-as-the-governor-of-uttarakhand-at-lok-bhavan-on-monday/",
+    "last_updated": "2026-10-19",
+    "type": "official"
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "fee-common",
+    "title": "Common fees (one-time and annual) for all programmes",
+    "content": "Common fees irrespective of programme: Admission Fee Rs 2,000 (one time, non-refundable); Caution Money Rs 5,000 (one time, refundable); Degree Fee Rs 750 (one time, non-refundable); University Magazine Fee Rs 100 (annual); Student Council Fee Rs 100 (annual). Admission is confirmed only after the admission fee is deposited by the specified date. Registration (application) fee: Rs 800 (Rs 400 for SC/ST/PH candidates of Uttarakhand).",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-hostel",
+    "title": "Hostel fees",
+    "content": "Hostel fees: Lodging Rs 6,600 per semester; Electricity, water and utilities Rs 2,200 per semester; Mess caution money Rs 2,000 (one time, refundable). For BPL candidates the lodging fee is Rs 3,000 and electricity/water/utilities Rs 1,500 per semester. Hostel fees increase by 5% per annum from the next academic session. Mess charges are actual, as per tender rates for food.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-sc-st-waiver",
+    "title": "Fee waiver for SC/ST candidates of Uttarakhand",
+    "content": "SC/ST candidates from Uttarakhand pay 50% of the tuition fee and other fees; the university provides a 50% fee waiver for Uttarakhand SC/ST candidates.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-other-fees-meaning",
+    "title": "What 'Other fees' include",
+    "content": "'Other fees' per semester include equipment/consumable fee, library fee, computer/internet fee, examination fee, sports/games/cultural activity fee, student aid fee, and medical/ID charges.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-refund",
+    "title": "Fee refund rules",
+    "content": "Fees are refunded as per UGC norms on a written application with the fee receipt and the Head of School/Department's recommendation. If a student withdraws before classes start, the entire fee is refunded after a Rs 1,000 processing fee, provided the seat is filled from the merit/wait list. Prospectus, registration fees and Ph.D. fees are non-refundable. Hostel/mess fee is refunded after deducting proportionate usage. Caution money and mess rebate must be claimed within one year of passing, with a No Dues Certificate.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-late",
+    "title": "Late payment of fees and late registration",
+    "content": "A late payment charge of 10% annually on the total fee of the programme applies if semester or hostel fees are not paid in time. A student who has not paid the semester fee before the end-semester exam may not be allowed to sit it, and may be struck off the rolls; unpaid hostel/mess fee can lead to being asked to vacate the room. Late registration (within one week of classes starting, if recommended by the HoD) carries a fee of Rs 500.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-phd",
+    "title": "Ph.D. fees",
+    "content": "Ph.D. programmes (all): tuition fee Rs 10,000 and other fee Rs 10,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25"
+  },
+  {
+    "id": "fee-school-01",
+    "title": "Tuition and other fees per semester: School of Physical Sciences",
+    "content": "B.Sc. Physics (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.Sc. Chemistry (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.Sc. Mathematics (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; M.Sc. Physics: tuition Rs 10,000 + other Rs 10,000 per semester; M.Sc. Mathematics: tuition Rs 10,000 + other Rs 10,000 per semester; M.Sc. Chemistry: tuition Rs 10,000 + other Rs 10,000 per semester; M.Sc. Material Science: tuition Rs 20,000 + other Rs 10,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-02",
+    "title": "Tuition and other fees per semester: School of Technology",
+    "content": "B.Tech. Computer Science & Engineering (Hons/Hons with Research): tuition Rs 40,000 + other Rs 10,000 per semester; B.Sc. Computer Science (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; M.Sc. Computer Science: tuition Rs 10,000 + other Rs 10,000 per semester; M.Tech. (Computer Science and Engineering): tuition Rs 25,000 + other Rs 10,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-03",
+    "title": "Tuition and other fees per semester: School of Design",
+    "content": "B.Des. (Bachelor of Design) (Hons/Hons with Research): tuition Rs 30,000 + other Rs 7,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-04",
+    "title": "Tuition and other fees per semester: School of Media & Communication Studies",
+    "content": "B.A. Media & Communication Studies (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Media & Communication Studies: tuition Rs 10,000 + other Rs 15,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-05",
+    "title": "Tuition and other fees per semester: School of Management",
+    "content": "B.Com. (Hons/Hons with Research) - Batch I (Morning Classes): tuition Rs 30,000 + other Rs 7,000 per semester; B.Com. (Hons/Hons with Research) - Batch II (Afternoon Classes): tuition Rs 30,000 + other Rs 7,000 per semester; BBA (Hons/Hons with Research): tuition Rs 30,000 + other Rs 7,000 per semester; Master of Business Administration (MBA): tuition Rs 30,000 + other Rs 7,000 per semester; Executive MBA (Weekend Programme): tuition Rs 25,000 + other Rs 0 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-06",
+    "title": "Tuition and other fees per semester: School of Languages",
+    "content": "B.A. English (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.A. Spanish (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.A. German (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.A. Chinese (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.A. Japanese (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; B.A. French (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; M.A. English: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Spanish: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. German: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Chinese: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Japanese: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. French: tuition Rs 10,000 + other Rs 7,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-07",
+    "title": "Tuition and other fees per semester: School of Social Sciences",
+    "content": "B.Sc. Economics (Hons/Hons with Research): tuition Rs 7,000 + other Rs 7,000 per semester; B.Sc. in Applied Psychology (Hons/Hons with Research): tuition Rs 7,000 + other Rs 7,000 per semester; M.A. Economics: tuition Rs 10,000 + other Rs 7,000 per semester; M.Sc. Economics: tuition Rs 10,000 + other Rs 7,000 per semester; M.Sc. in Applied Psychology: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Social Work: tuition Rs 10,000 + other Rs 7,000 per semester; M.A./M.Sc. Anthropology: tuition Rs 10,000 + other Rs 7,000 per semester; M.A. Hindu Studies: tuition Rs 10,000 + other Rs 7,000 per semester; Master of Library and Information Science (MLISc): tuition Rs 7,000 + other Rs 7,000 per semester; Master of Library and Information Science (MLISc) after BLib.Sc/BLISc: tuition Rs 7,000 + other Rs 7,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-08",
+    "title": "Tuition and other fees per semester: Dr. Nitya Nand Himalayan Research and Study Centre",
+    "content": "B.Sc. Geology (Hons/Hons with Research): tuition Rs 7,000 + other Rs 7,000 per semester; B.Sc. Geography (Hons/Hons with Research): tuition Rs 7,000 + other Rs 7,000 per semester; M.Sc. Geography: tuition Rs 10,000 + other Rs 10,000 per semester; M.Sc. Geology: tuition Rs 10,000 + other Rs 10,000 per semester; M.A. Theatre: tuition Rs 10,000 + other Rs 7,000 per semester; PG Diploma in GIS (Geographic Information System): tuition Rs 15,000 + other Rs 10,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-09",
+    "title": "Tuition and other fees per semester: School of Biological Sciences",
+    "content": "B.Sc. Biological Sciences (Hons/Hons with Research): tuition Rs 10,000 + other Rs 7,000 per semester; M.Sc. Biological Sciences: tuition Rs 10,000 + other Rs 10,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-10",
+    "title": "Tuition and other fees per semester: School of Environment and Natural Resources",
+    "content": "M.Sc. Environmental Science: tuition Rs 10,000 + other Rs 10,000 per semester; M.Sc. Environmental Science (Specialisation in NRM): tuition Rs 10,000 + other Rs 10,000 per semester; M.Tech. Environmental Technology: tuition Rs 10,000 + other Rs 17,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  },
+  {
+    "id": "fee-school-11",
+    "title": "Tuition and other fees per semester: Dr. Nitya Nand Himalayan Research and Study Centre (Global South Centre for Urban Studies)",
+    "content": "M.Sc. Urban Development Management: tuition Rs 28,000 + other Rs 7,000 per semester.",
+    "source_url": "https://doonuniversity.ac.in/storage/upload/docs/20260525125701d1762563a7.pdf",
+    "last_updated": "2026-05-25",
+    "type": "fee_table"
+  }
+]

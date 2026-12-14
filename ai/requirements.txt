@@ -1,0 +1,10 @@
+# AI-only packages, pinned to the versions the assistant was built and tested with
+# (Python 3.14.11, Windows). If your Python version cannot find one of these exact versions,
+# install the same packages without the "==version" part and re-run the tests.
+numpy
+python-dotenv
+google-genai
+sentence-transformers
+torch
+transformers
+# optional, only for ai/measure.py:  psutil==7.2.2
