@@ -274,6 +274,7 @@ function send(text) {
     current = { id: Date.now().toString(36), created: Date.now(), title: text.length > 42 ? text.slice(0, 42) + "…" : text, messages: [] };
     chats.unshift(current);
   }
+  stopVoice(true);
   const m = { role: "user", text, t: Date.now() };
   current.messages.push(m);
   saveChats();
@@ -377,32 +378,67 @@ async function copyText(text, btn) {
 }
 
 // ---- Voice input --------------------------------------------
+// Keeps listening through pauses. It stops only when you tap the mic again or send the message.
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-let rec = null, listening = false, baseText = "";
+const MAX_EMPTY_RESTARTS = 5;      // gives up after about this many silent restarts
+let rec = null, listening = false, wantListening = false, baseText = "", emptyRestarts = 0;
+
+function joinText(a, b) { return [a, b.trim()].filter(Boolean).join(" "); }
+
+function setListening(on) {
+  listening = on;
+  micBtn.classList.toggle("on", on);
+  micBtn.setAttribute("aria-label", on ? "Stop listening" : "Speak your question");
+  input.placeholder = on ? "Listening... tap the mic to stop" : "Message the assistant";
+}
+
+function stopVoice(discard = false) {
+  wantListening = false;
+  // abort() throws away words that are still being processed (used when the message is sent)
+  if (rec && listening) { try { discard ? rec.abort() : rec.stop(); } catch { /* already stopped */ } }
+  setListening(false);
+}
+
 if (!SR || !window.isSecureContext) {
   micBtn.hidden = true; // voice input needs https or localhost
 } else {
   rec = new SR();
   rec.lang = "en-IN";
   rec.interimResults = true;
+  // Phones work better with short sessions that we restart ourselves
+  rec.continuous = !matchMedia("(pointer: coarse)").matches;
+
   rec.onresult = (e) => {
-    const heard = [...e.results].map((r) => r[0].transcript).join("");
-    input.value = (baseText ? baseText + " " : "") + heard;
+    emptyRestarts = 0;
+    let heard = "";
+    for (let i = 0; i < e.results.length; i++) heard += e.results[i][0].transcript;
+    input.value = joinText(baseText, heard);
     autosize();
     updateSend();
   };
-  rec.onend = rec.onerror = () => setListening(false);
+
+  rec.onerror = (e) => {
+    if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) wantListening = false;
+  };
+
+  rec.onend = () => {
+    baseText = input.value.trim();
+    if (wantListening && emptyRestarts < MAX_EMPTY_RESTARTS) {
+      emptyRestarts++;
+      try { rec.start(); return; } catch { /* could not restart */ }
+    }
+    wantListening = false;
+    setListening(false);
+  };
 }
-function setListening(on) {
-  listening = on;
-  micBtn.classList.toggle("on", on);
-  micBtn.setAttribute("aria-label", on ? "Stop listening" : "Speak your question");
-}
+
 micBtn.onclick = () => {
   if (!rec || busy) return;
-  if (listening) { rec.stop(); return; }
+  if (wantListening) { stopVoice(); return; }
   baseText = input.value.trim();
-  try { rec.start(); setListening(true); } catch { /* already started */ }
+  emptyRestarts = 0;
+  wantListening = true;
+  try { rec.start(); setListening(true); } catch { wantListening = false; }
 };
 
 // ---- UI helpers ---------------------------------------------
